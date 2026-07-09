@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+#root{
+  font-family:"Inter", sans-serif;
+  font-optical-sizing:auto;
+  font-style: normal;
+}
+
+/* @keyframes scrollLeft {
+  0% {
+    transform: translateX(0%);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes scrollRight {
+  0% {
+    transform: translateX(-50%);
+  }
+
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+.animate-scroll-left {
+  width: max-content;
+  animation: scrollLeft 25s linear infinite;
+}
+
+.animate-scroll-right {
+  width: max-content;
+  animation: scrollRight 25s linear infinite;
+} */
